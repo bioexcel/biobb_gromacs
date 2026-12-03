@@ -105,6 +105,14 @@ class MdrunPlumed(MdrunBase):
                 else:
                     shutil.copy2(s, d)
 
+        # Files of the folder where mdrun runs (without sandbox, the cwd): not PLUMED outputs unless mdrun changes them
+        self._files_before_run = self._file_stamps()
+
+    def _file_stamps(self) -> dict[str, tuple[int, int]]:
+        """Go from the folder where mdrun runs to the modification time and size of each of its files."""
+        return {entry.name: (entry.stat().st_mtime_ns, entry.stat().st_size)
+                for entry in os.scandir(self.stage_io_dict["unique_dir"]) if entry.is_file()}
+
     def _extra_copy_to_host(self) -> None:
         """Copy PLUMED-generated output files from the sandbox to the host."""
         # Bulk Copy PLUMED outputs
@@ -117,14 +125,19 @@ class MdrunPlumed(MdrunBase):
             input_filenames = [os.path.basename(f) for f in self.io_dict["in"].values() if f]
             # We ignore standard GMX outputs already copied
             gmx_output_filenames = [os.path.basename(f) for f in self.stage_io_dict["out"].values() if f and isinstance(f, str)]
+            # We ignore the log files of the block and of the workflow (without sandbox they can be in the cwd)
+            log_paths = [getattr(handler, "baseFilename", None) for log in (self.out_log, self.err_log, self.global_log) if log for handler in log.handlers]
 
             fu.log(f"Searching for PLUMED outputs in {unique_dir}...", self.out_log)
+            files_after_run = self._file_stamps()
             for item in os.listdir(unique_dir):
                 if item not in input_filenames and item not in gmx_output_filenames:
                     if os.path.isdir(os.path.join(unique_dir, item)):
                         # Skip directories
                         continue
-                    # NOTE: Here we could list specific PLUMED output patterns or skip files contained in the input_plumed_folder
+                    if self._files_before_run.get(item) == files_after_run.get(item) or os.path.join(unique_dir, item) in log_paths:
+                        # The folder had it before mdrun ran, unchanged (ie: a file of the PLUMED folder or of the cwd), or a log file
+                        continue
                     src = os.path.join(unique_dir, item)
                     dst = os.path.join(dest_folder, item)
                     fu.log(f"Copying PLUMED output: {item} --> {dest_folder}", self.out_log)
