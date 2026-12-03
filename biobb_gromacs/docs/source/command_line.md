@@ -13,8 +13,6 @@ Command:
 ```python
 append_ligand -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: append_ligand [-h] [-c CONFIG] --input_top_zip_path INPUT_TOP_ZIP_PATH --input_itp_path INPUT_ITP_PATH -o OUTPUT_TOP_ZIP_PATH [--input_posres_itp_path INPUT_POSRES_ITP_PATH]
     
     This command takes a ligand ITP file and inserts it in a topology
@@ -83,8 +81,6 @@ Command:
 ```python
 convert_tpr -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: convert_tpr [-h] [-c CONFIG] --input_tpr_path INPUT_TPR_PATH -o OUTPUT_TPR_PATH [--input_ndx_path INPUT_NDX_PATH]
     
     Wrapper of the GROMACS convert-tpr module.
@@ -202,8 +198,6 @@ Command:
 ```python
 editconf -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: editconf [-h] [-c CONFIG] -i INPUT_GRO_PATH -o OUTPUT_GRO_PATH
     
     Wrapper of the GROMACS gmx editconf module.
@@ -322,8 +316,6 @@ Command:
 ```python
 genion -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: genion [-h] [-c CONFIG] --input_tpr_path INPUT_TPR_PATH --output_gro_path OUTPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH --output_top_zip_path OUTPUT_TOP_ZIP_PATH [--input_ndx_path INPUT_NDX_PATH]
     
     Wrapper for the GROMACS genion module.
@@ -460,8 +452,6 @@ Command:
 ```python
 genrestr -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: genrestr [-h] [-c CONFIG] --input_structure_path INPUT_STRUCTURE_PATH -o OUTPUT_ITP_PATH [--input_ndx_path INPUT_NDX_PATH]
     
     Wrapper for the GROMACS genrestr module.
@@ -583,8 +573,6 @@ Command:
 ```python
 gmxselect -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: gmxselect [-h] [-c CONFIG] --input_structure_path INPUT_STRUCTURE_PATH -o OUTPUT_NDX_PATH [--input_ndx_path INPUT_NDX_PATH]
     
     Wrapper for the GROMACS select module.
@@ -703,8 +691,6 @@ Command:
 ```python
 grompp -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: grompp [-h] [-c CONFIG] --input_gro_path INPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH -o OUTPUT_TPR_PATH [--input_cpt_path INPUT_CPT_PATH] [--input_ndx_path INPUT_NDX_PATH] [--input_mdp_path INPUT_MDP_PATH]
     
     Wrapper for the GROMACS grompp module.
@@ -845,8 +831,6 @@ Command:
 ```python
 grompp_mdrun -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: grompp_mdrun [-h] [-c CONFIG] --input_gro_path INPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH --output_trr_path OUTPUT_TRR_PATH --output_gro_path OUTPUT_GRO_PATH --output_edr_path OUTPUT_EDR_PATH --output_log_path OUTPUT_LOG_PATH [--input_cpt_path INPUT_CPT_PATH] [--input_ndx_path INPUT_NDX_PATH] [--input_mdp_path INPUT_MDP_PATH] [--output_xtc_path OUTPUT_XTC_PATH] [--output_cpt_path OUTPUT_CPT_PATH] [--output_dhdl_path OUTPUT_DHDL_PATH] [--output_tpr_path OUTPUT_TPR_PATH]
     
     Wrapper for the GROMACS grompp_mdrun module.
@@ -1112,8 +1096,6 @@ Command:
 ```python
 make_ndx -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: make_ndx [-h] [-c CONFIG] --input_structure_path INPUT_STRUCTURE_PATH -o OUTPUT_NDX_PATH [--input_ndx_path INPUT_NDX_PATH]
     
     Wrapper for the GROMACS make_ndx module.
@@ -1240,8 +1222,6 @@ Command:
 ```python
 mdrun -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: mdrun [-h] [-c CONFIG] --input_tpr_path INPUT_TPR_PATH --output_gro_path OUTPUT_GRO_PATH --output_edr_path OUTPUT_EDR_PATH --output_log_path OUTPUT_LOG_PATH [--output_trr_path OUTPUT_TRR_PATH] [--input_cpt_path INPUT_CPT_PATH] [--output_xtc_path OUTPUT_XTC_PATH] [--output_cpt_path OUTPUT_CPT_PATH] [--output_dhdl_path OUTPUT_DHDL_PATH]
     
     Wrapper for the GROMACS mdrun module.
@@ -1478,8 +1458,6 @@ Command:
 ```python
 mdrun_plumed -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: mdrun_plumed [-h] [-c CONFIG] --input_tpr_path INPUT_TPR_PATH --output_gro_path OUTPUT_GRO_PATH --output_edr_path OUTPUT_EDR_PATH --output_log_path OUTPUT_LOG_PATH [--output_trr_path OUTPUT_TRR_PATH] [--input_cpt_path INPUT_CPT_PATH] [--output_xtc_path OUTPUT_XTC_PATH] [--output_cpt_path OUTPUT_CPT_PATH] [--output_dhdl_path OUTPUT_DHDL_PATH] [--input_plumed_path INPUT_PLUMED_PATH] [--input_plumed_folder INPUT_PLUMED_FOLDER] [--output_plumed_folder OUTPUT_PLUMED_FOLDER]
     
     Wrapper for the GROMACS mdrun with PLUMED module.
@@ -1594,8 +1572,6 @@ Command:
 ```python
 ndx2resttop -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: ndx2resttop [-h] [-c CONFIG] --input_ndx_path INPUT_NDX_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH -o OUTPUT_TOP_ZIP_PATH
     
     Generate a restrained topology from an index NDX file.
@@ -1659,8 +1635,6 @@ Command:
 ```python
 pdb2gmx -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: pdb2gmx [-h] [-c CONFIG] -i INPUT_PDB_PATH --output_gro_path OUTPUT_GRO_PATH --output_top_zip_path OUTPUT_TOP_ZIP_PATH
     
     Wrapper for the GROMACS pdb2gmx module.
@@ -1782,8 +1756,6 @@ Command:
 ```python
 solvate -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: solvate [-h] [-c CONFIG] --input_solute_gro_path INPUT_SOLUTE_GRO_PATH --output_gro_path OUTPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH --output_top_zip_path OUTPUT_TOP_ZIP_PATH [--input_solvent_gro_path INPUT_SOLVENT_GRO_PATH]
     
     Wrapper for the GROMACS solvate module.
@@ -1911,8 +1883,6 @@ Command:
 ```python
 trjcat -h
 ```
-    /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
-      warnings.warn(
     usage: trjcat [-h] [-c CONFIG] -i INPUT_TRJ_ZIP_PATH -o OUTPUT_TRJ_PATH
     
     Wrapper for the GROMACS trjcat module.
