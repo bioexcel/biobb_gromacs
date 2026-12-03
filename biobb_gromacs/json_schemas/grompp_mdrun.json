@@ -305,26 +305,38 @@
                 "num_threads": {
                     "type": "integer",
                     "default": 0,
-                    "wf_prop": true,
-                    "description": "Let GROMACS guess. The number of threads that are going to be used."
+                    "wf_prop": false,
+                    "description": "Let GROMACS guess. The number of threads that are going to be used.",
+                    "min": 0,
+                    "max": 1000,
+                    "step": 1
                 },
                 "num_threads_mpi": {
                     "type": "integer",
                     "default": 0,
-                    "wf_prop": true,
-                    "description": "Let GROMACS guess. The number of GROMACS MPI threads that are going to be used."
+                    "wf_prop": false,
+                    "description": "Let GROMACS guess. The number of GROMACS MPI threads that are going to be used.",
+                    "min": 0,
+                    "max": 1000,
+                    "step": 1
                 },
                 "num_threads_omp": {
                     "type": "integer",
                     "default": 0,
-                    "wf_prop": true,
-                    "description": "Let GROMACS guess. The number of GROMACS OPENMP threads that are going to be used. If bigger than 0, OMP_NUM_THREADS is also set to this value for the mdrun process only, replacing any value inherited from the environment or set in env_vars_dict."
+                    "wf_prop": false,
+                    "description": "Let GROMACS guess. The number of GROMACS OPENMP threads that are going to be used. If bigger than 0, OMP_NUM_THREADS is also set to this value for the mdrun process only, replacing any value inherited from the environment or set in env_vars_dict.",
+                    "min": 0,
+                    "max": 1000,
+                    "step": 1
                 },
                 "num_threads_omp_pme": {
                     "type": "integer",
                     "default": 0,
-                    "wf_prop": true,
-                    "description": "Let GROMACS guess. The number of GROMACS OPENMP_PME threads that are going to be used."
+                    "wf_prop": false,
+                    "description": "Let GROMACS guess. The number of GROMACS OPENMP_PME threads that are going to be used.",
+                    "min": 0,
+                    "max": 1000,
+                    "step": 1
                 },
                 "use_gpu": {
                     "type": "boolean",
