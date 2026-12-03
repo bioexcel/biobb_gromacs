@@ -847,7 +847,7 @@ grompp_mdrun -h
 ```
     /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages/Bio/__init__.py:138: BiopythonWarning: You may be importing Biopython from inside the source tree. This is bad practice and might lead to downstream issues. In particular, you might encounter ImportErrors due to missing compiled C extensions. We recommend that you try running your code from outside the source tree. If you are outside the source tree then you have a pyproject.toml file in an unexpected directory: /home/rchaves/miniforge3/envs/biobb_all/lib/python3.12/site-packages
       warnings.warn(
-    usage: grompp_mdrun [-h] [-c CONFIG] --input_gro_path INPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH --output_trr_path OUTPUT_TRR_PATH --output_gro_path OUTPUT_GRO_PATH --output_edr_path OUTPUT_EDR_PATH --output_log_path OUTPUT_LOG_PATH [--input_cpt_path INPUT_CPT_PATH] [--input_ndx_path INPUT_NDX_PATH] [--input_mdp_path INPUT_MDP_PATH] [--output_xtc_path OUTPUT_XTC_PATH] [--output_cpt_path OUTPUT_CPT_PATH] [--output_dhdl_path OUTPUT_DHDL_PATH]
+    usage: grompp_mdrun [-h] [-c CONFIG] --input_gro_path INPUT_GRO_PATH --input_top_zip_path INPUT_TOP_ZIP_PATH --output_trr_path OUTPUT_TRR_PATH --output_gro_path OUTPUT_GRO_PATH --output_edr_path OUTPUT_EDR_PATH --output_log_path OUTPUT_LOG_PATH [--input_cpt_path INPUT_CPT_PATH] [--input_ndx_path INPUT_NDX_PATH] [--input_mdp_path INPUT_MDP_PATH] [--output_xtc_path OUTPUT_XTC_PATH] [--output_cpt_path OUTPUT_CPT_PATH] [--output_dhdl_path OUTPUT_DHDL_PATH] [--output_tpr_path OUTPUT_TPR_PATH]
     
     Wrapper for the GROMACS grompp_mdrun module.
     
@@ -883,6 +883,8 @@ grompp_mdrun -h
                             Path to the output GROMACS checkpoint file CPT. Accepted formats: cpt.
       --output_dhdl_path OUTPUT_DHDL_PATH
                             Path to the output dhdl.xvg file only used when free energy calculation is turned on. Accepted formats: xvg.
+      --output_tpr_path OUTPUT_TPR_PATH
+                            Path to the output portable binary run file TPR written by grompp and read by mdrun. If not given, a temporary file is used. Accepted formats: tpr.
 ### I / O Arguments
 Syntax: input_argument (datatype) : Definition
 
@@ -899,6 +901,7 @@ Config input / output arguments for this building block:
 * **output_xtc_path** (*string*): Path to the GROMACS compressed trajectory file XTC. File type: output. [Sample file](None). Accepted formats: XTC
 * **output_cpt_path** (*string*): Path to the output GROMACS checkpoint file CPT. File type: output. [Sample file](None). Accepted formats: CPT
 * **output_dhdl_path** (*string*): Path to the output dhdl.xvg file only used when free energy calculation is turned on. File type: output. [Sample file](None). Accepted formats: XVG
+* **output_tpr_path** (*string*): Path to the output portable binary run file TPR written by grompp and read by mdrun. If not given, a temporary file is used. File type: output. [Sample file](None). Accepted formats: TPR
 ### Config
 Syntax: input_parameter (datatype) - (default_value) Definition
 

@@ -217,6 +217,22 @@
                 }
             ]
         },
+        "output_tpr_path": {
+            "type": "string",
+            "description": "Path to the output portable binary run file TPR written by grompp and read by mdrun. If not given, a temporary file is used",
+            "filetype": "output",
+            "sample": null,
+            "enum": [
+                ".*\\.tpr$"
+            ],
+            "file_formats": [
+                {
+                    "extension": ".*\\.tpr$",
+                    "description": "Path to the output portable binary run file TPR written by grompp and read by mdrun. If not given, a temporary file is used",
+                    "edam": "format_2333"
+                }
+            ]
+        },
         "properties": {
             "type": "object",
             "properties": {
