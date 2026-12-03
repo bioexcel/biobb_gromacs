@@ -140,19 +140,17 @@ class MdrunBase(GromacsBlock):
         if not self.noappend:
             return
 
-        def capture_part_pattern(filename):
-            """Capture the 'part' pattern followed by digits from a string."""
-            match = re.search(r'part\d+', filename)
-            return match.group(0) if match else None
-
-        # List files in the staging directory and find the part000x pattern
-        staging_path = self.stage_io_dict["unique_dir"]
-        files_in_staging = list(pathlib.Path(staging_path).glob('*'))
-        part_pattern = None
-        for file in files_in_staging:
-            part_pattern = capture_part_pattern(file.name)
-            if part_pattern:
-                break
+        # Part number of this execution: the highest one of the files named after the outputs (<stem>.partNNNN<suffix>,
+        # next to each output). Without sandbox the folder is the cwd, with the parts of earlier executions and other files
+        staging_path = pathlib.Path(self.stage_io_dict["unique_dir"])
+        part_numbers = []
+        for stage_file_path in self.stage_io_dict["out"].values():
+            if stage_file_path and pathlib.Path(stage_file_path).suffix != '.cpt':
+                output_path = staging_path / stage_file_path
+                part_name = re.compile(rf"{re.escape(output_path.stem)}\.part(\d+){re.escape(output_path.suffix)}")
+                if output_path.parent.is_dir():
+                    part_numbers += [match.group(1) for file in output_path.parent.iterdir() if (match := part_name.fullmatch(file.name))]
+        part_pattern = f"part{max(part_numbers, key=int)}" if part_numbers else None
 
         # Update expected output files
         for file_ref, stage_file_path in self.stage_io_dict["out"].items():
